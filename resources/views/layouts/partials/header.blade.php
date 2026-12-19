@@ -528,7 +528,7 @@
     <div class="cwb-topbar">
         <div class="container">
             <div class="cwb-topbar-tagline">
-                <span>Education For All Is Our Aim</span>
+                <span>&nbsp;</span>
             </div>
 
             <div class="cwb-topbar-actions">
