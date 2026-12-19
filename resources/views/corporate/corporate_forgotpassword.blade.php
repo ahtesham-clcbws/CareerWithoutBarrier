@@ -23,10 +23,9 @@
                         <div class="card" style="border-radius: 1rem;">
                             <div class="row g-0">
                                 <div class="col-md-6 col-lg-5 d-none d-md-block">
-
                                     <img class="img-fluid"
-                                        src="https://www.21kschool.com/blog/wp-content/uploads/2021/01/rptgtpxd-1396254731.jpg"
-                                        alt="login form" style="border-radius: 1rem 0 0 1rem;height:100%" />
+                                        src="{{ asset('website/assets/images/auth/institute-login.webp') }}"
+                                        alt="Institute Forgot Password" style="border-radius: 1rem 0 0 1rem; height: 100%; width: 100%; object-fit: cover;" />
                                 </div>
                                 <div class="col-md-6 col-lg-7 d-flex align-items-center">
                                     <div class="card-body p-lg-5 p-4 text-black">

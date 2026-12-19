@@ -752,9 +752,7 @@
                     <div class="pop-up row">
                         <!--POP UP IMG-->
                         <div class="pop-up1 col-12 col-lg-6"
-                            style="background: url('https://www.21kschool.com/blog/wp-content/uploads/2021/01/rptgtpxd-1396254731.jpg');">
-                            <!-- <img class="pop-im" src="https://www.21kschool.com/blog/wp-content/uploads/2021/01/rptgtpxd-1396254731.jpg" alt=""> -->
-
+                            style="background: url('{{ asset('website/assets/images/auth/student-login.webp') }}') center/cover no-repeat;">
                         </div>
                         <!--POP UP TRAVEL BOOKING FORM DEATILES-->
                         <div class="pop-up2">
@@ -812,8 +810,7 @@
                     <div class="pop-up row">
                         <!--POP UP IMG-->
                         <div class="pop-up1 col-12 col-lg-6"
-                            style="background: url('https://www.21kschool.com/blog/wp-content/uploads/2021/01/rptgtpxd-1396254731.jpg');">
-                            <!-- <img class="pop-im" src="https://www.21kschool.com/blog/wp-content/uploads/2021/01/rptgtpxd-1396254731.jpg" alt=""> -->
+                            style="background: url('{{ asset('website/assets/images/auth/student-login.webp') }}') center/cover no-repeat;">
                         </div>
                         <!--POP UP TRAVEL BOOKING FORM DEATILES-->
                         <div class="pop-up2">
@@ -901,9 +898,7 @@
                     <div class="pop-up row">
                         <!--POP UP IMG-->
                         <div class="pop-up1 col-12 col-lg-6"
-                            style="background: url('https://www.21kschool.com/blog/wp-content/uploads/2021/01/rptgtpxd-1396254731.jpg');">
-                            <!-- <img class="pop-im" src="https://www.21kschool.com/blog/wp-content/uploads/2021/01/rptgtpxd-1396254731.jpg" alt=""> -->
-
+                            style="background: url('{{ asset('website/assets/images/auth/student-login.webp') }}') center/cover no-repeat;">
                         </div>
                         <!--POP UP TRAVEL BOOKING FORM DEATILES-->
                         <div class="pop-up2">
